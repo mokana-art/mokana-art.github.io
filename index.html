@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moka'na Art Commission</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff5f9;
+  color: #65485a;
+}
+
+header {
+  padding: 45px 20px;
+  text-align: center;
+  background: #f5d5e5;
+}
+
+header h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+header p {
+  color: #89677b;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 18px;
+  background: white;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a45f85;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  line-height: 1.8;
+}
+
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 4px 15px #e8cbd9;
+}
+
+.art {
+  min-height: 120px;
+  background: #fce6f0;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+  color: #bc83a2;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.price {
+  margin-bottom: 15px;
+}
+
+.contact {
+  text-align: center;
+  background: #f5d5e5;
+  border-radius: 20px;
+  padding: 35px 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: #c779a2;
+  color: white;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 35px;
+  background: #f5d5e5;
+}
+
+@media(max-width: 450px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>♡ Moka'na ♡</h1>
+  <p>Digital Artist & Illustrator</p>
+  <p>Welcome to my little art world!</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#price">Prices</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+  <h2>Hello, Welcome! 🌸</h2>
+  <p>
+    Welcome to Moka'na Art Commission!<br>
+    I create illustrations with love and creativity.
+  </p>
+  <a href="#portfolio" class="btn">
+    Explore My Art ♡
+  </a>
+</div>
+
+<section id="portfolio">
+  <h2>♡ My Portfolio ♡</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="art">Artwork 01</div>
+      <h3>Illustration</h3>
+      <p>My original artwork.</p>
+    </div>
+
+    <div class="card">
+      <div class="art">Artwork 02</div>
+      <h3>Character Art</h3>
+      <p>Character illustration.</p>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <h2>♡ Commission Prices ♡</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Headshot</h3>
+      <p class="price">Rp 30.000</p>
+      <p>Portrait illustration</p>
+    </div>
+
+    <div class="card">
+      <h3>Half Body</h3>
+      <p class="price">Rp 50.000</p>
+      <p>Half body illustration</p>
+    </div>
+
+    <div class="card">
+      <h3>Full Body</h3>
+      <p class="price">Rp 80.000</p>
+      <p>Full character illustration</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>♡ Terms of Service ♡</h2>
+  <div class="card">
+    <p>• Please discuss your request before ordering.</p>
+    <p>• Provide clear character references.</p>
+    <p>• Revisions should be discussed beforehand.</p>
+    <p>• Prices may change depending on complexity.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>Interested in my art?</h2>
+    <p>Feel free to contact Moka'na!</p>
+
+    <a class="btn"
+    href="https://instagram.com/USERNAME">
+      Contact Me ♡
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Moka'na (@mokaflufy)</p>
+  <p>Made with love ♡</p>
+</footer>
+
+</body>
+</html>
