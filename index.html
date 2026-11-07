@@ -1,242 +1,89 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Moka'na Art Commission</title>
-
-<style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #fff5f9;
-  color: #65485a;
-}
-
-header {
-  padding: 45px 20px;
-  text-align: center;
-  background: #f5d5e5;
-}
-
-header h1 {
-  font-size: 38px;
-  margin-bottom: 12px;
-}
-
-header p {
-  color: #89677b;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  padding: 18px;
-  background: white;
-  flex-wrap: wrap;
-}
-
-nav a {
-  text-decoration: none;
-  color: #a45f85;
-  font-weight: bold;
-}
-
-.hero {
-  padding: 65px 20px;
-  text-align: center;
-}
-
-.hero h2 {
-  font-size: 30px;
-  margin-bottom: 15px;
-}
-
-.hero p {
-  line-height: 1.8;
-}
-
-section {
-  max-width: 900px;
-  margin: auto;
-  padding: 40px 20px;
-}
-
-h2 {
-  text-align: center;
-  margin-bottom: 25px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-}
-
-.card {
-  background: white;
-  padding: 22px;
-  border-radius: 18px;
-  text-align: center;
-  box-shadow: 0 4px 15px #e8cbd9;
-}
-
-.art {
-  min-height: 120px;
-  background: #fce6f0;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  margin-bottom: 12px;
-  color: #bc83a2;
-}
-
-.card h3 {
-  margin: 10px 0;
-}
-
-.card p {
-  line-height: 1.6;
-  font-size: 14px;
-}
-
-.price {
-  margin-bottom: 15px;
-}
-
-.contact {
-  text-align: center;
-  background: #f5d5e5;
-  border-radius: 20px;
-  padding: 35px 20px;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 14px 28px;
-  border-radius: 30px;
-  background: #c779a2;
-  color: white;
-  text-decoration: none;
-}
-
-footer {
-  text-align: center;
-  padding: 30px;
-  margin-top: 35px;
-  background: #f5d5e5;
-}
-
-@media(max-width: 450px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5ead8">
+  <title>Moka'na — Art Commission</title>
+  <style>
+    :root{--cream:#f8f1e5;--paper:#fffaf1;--brown:#5b4032;--muted:#927968;--line:#e7d7c4;--accent:#c58f78;--sage:#a9b5a0;--pink:#e8c9c2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+    header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-family:Georgia,serif;font-size:25px;font-weight:bold;letter-spacing:.4px}.brand span{color:var(--accent)}
+    nav{display:flex;gap:22px;align-items:center;font-size:14px;color:var(--muted)}nav a:hover{color:var(--brown)}
+    .btn{display:inline-block;background:var(--brown);color:white;padding:11px 18px;border-radius:8px;font-weight:bold;font-size:14px;border:1px solid var(--brown)}
+    .btn.light{background:transparent;color:var(--brown)}.menu{display:none;background:none;border:1px solid var(--line);border-radius:7px;padding:8px 11px;color:var(--brown);font-size:18px}
+    .hero{padding:76px 0 65px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+    h1,h2,h3{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(42px,7vw,68px);margin:12px 0 18px;font-weight:normal}
+    .hero p{max-width:560px;color:var(--muted);font-size:17px}.hero-card{background:var(--pink);border:1px solid #dfbdb4;border-radius:18px;padding:28px;min-height:300px;display:flex;align-items:center;justify-content:center;text-align:center}
+    .art-placeholder{width:100%;border:1px dashed #b78375;border-radius:12px;padding:40px 18px;color:#805e51;background:rgba(255,250,241,.42)}
+    .art-placeholder strong{display:block;font-family:Georgia,serif;font-size:27px;margin-bottom:8px}
+    section{padding:62px 0}.section-head{text-align:center;margin:0 auto 34px;max-width:620px}.section-head h2{font-size:36px;margin:8px 0}.section-head p{color:var(--muted);margin:0}
+    .about{background:var(--paper);border-block:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+    .note{background:var(--cream);padding:26px;border:1px solid var(--line);border-radius:12px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+    .card .icon{font-size:27px}.card h3{font-size:21px;margin:10px 0 6px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .price-list{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px}.price h3{font-size:23px;margin:0}.price .amount{font-family:Georgia,serif;font-size:28px;color:var(--accent);margin:10px 0}.price ul{padding-left:19px;color:var(--muted);font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.sample{aspect-ratio:1/1;background:#ead8c6;border:1px dashed #c7a994;border-radius:12px;display:grid;place-items:center;text-align:center;padding:18px;color:#8a6b58}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:3px solid var(--sage);padding:15px 12px;background:var(--paper);border-radius:0 0 10px 10px}.step b{font-family:Georgia,serif;font-size:24px;color:var(--accent)}
+    .terms{background:var(--paper);border:1px solid var(--line);padding:26px;border-radius:12px}.terms li{margin:8px 0;color:var(--muted)}
+    .contact{background:#ead8c6;text-align:center}.contact p{color:#806454}.contact .btn{margin:7px}
+    footer{padding:25px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+    @media(max-width:760px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:48px 0}.cards,.price-list{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.nav .btn{display:none}}
+  </style>
 </head>
-
 <body>
-
-<header>
-  <h1>♡ Moka'na ♡</h1>
-  <p>Digital Artist & Illustrator</p>
-  <p>Welcome to my little art world!</p>
-</header>
-
-<nav>
-  <a href="#home">Home</a>
-  <a href="#portfolio">Portfolio</a>
-  <a href="#price">Prices</a>
-  <a href="#contact">Contact</a>
-</nav>
-
-<div class="hero" id="home">
-  <h2>Hello, Welcome! 🌸</h2>
-  <p>
-    Welcome to Moka'na Art Commission!<br>
-    I create illustrations with love and creativity.
-  </p>
-  <a href="#portfolio" class="btn">
-    Explore My Art ♡
-  </a>
-</div>
-
-<section id="portfolio">
-  <h2>♡ My Portfolio ♡</h2>
-
-  <div class="cards">
-    <div class="card">
-      <div class="art">Artwork 01</div>
-      <h3>Illustration</h3>
-      <p>My original artwork.</p>
+<header><div class="wrap nav">
+  <a class="brand" href="#">Moka<span>'</span>na</a>
+  <button class="menu" aria-label="Buka menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+    <a href="#about">Tentang</a><a href="#services">Layanan</a><a href="#prices">Harga</a><a href="#gallery">Galeri</a><a href="#order">Cara pesan</a><a href="#terms">Ketentuan</a>
+  </nav>
+  <a class="btn" href="#contact">Pesan komisi</a>
+</div></header>
+<main>
+  <div class="wrap hero"><div class="hero-grid">
+    <div><div class="eyebrow">Independent artist • Commission open</div><h1>Small art,<br>made with heart.</h1>
+      <p>Selamat datang di Moka'na Art. Tempat untuk mengubah karakter dan ide kamu menjadi karya ilustrasi yang hangat dan personal.</p>
+      <a class="btn" href="#prices">Lihat harga</a> <a class="btn light" href="#gallery">Lihat karya</a>
     </div>
-
-    <div class="card">
-      <div class="art">Artwork 02</div>
-      <h3>Character Art</h3>
-      <p>Character illustration.</p>
+    <div class="hero-card"><div class="art-placeholder"><strong>Ruang karya Moka'na</strong>Ganti area ini dengan ilustrasi atau gambar karakter favoritmu.<br><small>Tambahkan gambar ke folder assets</small></div></div>
+  </div></div>
+  <section class="about" id="about"><div class="wrap about-grid">
+    <div><div class="eyebrow">A little introduction</div><h2>Halo, aku Moka'na!</h2><p>Aku artist yang menerima pesanan ilustrasi sesuai ide dan referensi kamu. Setiap pesanan dikerjakan dengan komunikasi yang jelas dari awal sampai selesai.</p></div>
+    <div class="note"><h3>✨ Tentang komisi</h3><p>Gunakan bagian ini untuk memperkenalkan gaya gambar, jenis karakter yang kamu sukai, serta informasi singkat tentang proses pengerjaan.</p><p><b>Status:</b> <span style="color:#71866b">● Open commission</span></p></div>
+  </div></section>
+  <section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What I offer</div><h2>Layanan</h2><p>Pilih jenis karya yang paling sesuai dengan kebutuhanmu.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">🎨</div><h3>Character Illustration</h3><p>Ilustrasi karakter original berdasarkan deskripsi atau referensi.</p></article>
+      <article class="card"><div class="icon">🖼️</div><h3>Custom Pose</h3><p>Karakter dengan pose dan ekspresi sesuai permintaan.</p></article>
+      <article class="card"><div class="icon">🌷</div><h3>Chibi Art</h3><p>Versi karakter bergaya chibi yang sederhana dan imut.</p></article>
     </div>
-  </div>
-</section>
-
-<section id="price">
-  <h2>♡ Commission Prices ♡</h2>
-
-  <div class="cards">
-    <div class="card">
-      <h3>Headshot</h3>
-      <p class="price">Rp 30.000</p>
-      <p>Portrait illustration</p>
+  </div></section>
+  <section id="prices" style="background:#f1e5d6"><div class="wrap"><div class="section-head"><div class="eyebrow">Commission menu</div><h2>Daftar harga</h2><p>Harga di bawah ini hanya contoh. Ubah sesuai tarif komisi kamu.</p></div>
+    <div class="price-list">
+      <article class="price"><h3>Headshot</h3><div class="amount">Rp 25.000+</div><ul><li>Fokus kepala dan bahu</li><li>1 karakter</li><li>Background sederhana</li></ul><a class="btn" href="#contact">Pilih paket</a></article>
+      <article class="price"><h3>Half Body</h3><div class="amount">Rp 50.000+</div><ul><li>Setengah badan</li><li>1 karakter</li><li>Background sederhana</li></ul><a class="btn" href="#contact">Pilih paket</a></article>
+      <article class="price"><h3>Full Body</h3><div class="amount">Rp 85.000+</div><ul><li>Seluruh badan</li><li>1 karakter</li><li>Background sederhana</li></ul><a class="btn" href="#contact">Pilih paket</a></article>
     </div>
-
-    <div class="card">
-      <h3>Half Body</h3>
-      <p class="price">Rp 50.000</p>
-      <p>Half body illustration</p>
-    </div>
-
-    <div class="card">
-      <h3>Full Body</h3>
-      <p class="price">Rp 80.000</p>
-      <p>Full character illustration</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <h2>♡ Terms of Service ♡</h2>
-  <div class="card">
-    <p>• Please discuss your request before ordering.</p>
-    <p>• Provide clear character references.</p>
-    <p>• Revisions should be discussed beforehand.</p>
-    <p>• Prices may change depending on complexity.</p>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="contact">
-    <h2>Interested in my art?</h2>
-    <p>Feel free to contact Moka'na!</p>
-
-    <a class="btn"
-    href="https://instagram.com/USERNAME">
-      Contact Me ♡
-    </a>
-  </div>
-</section>
-
-<footer>
-  <p>© 2026 Moka'na (@mokaflufy)</p>
-  <p>Made with love ♡</p>
-</footer>
-
-</body>
-</html>
+  </div></section>
+  <section id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected works</div><h2>Galeri karya</h2><p>Ganti kotak-kotak ini dengan contoh hasil ilustrasimu sendiri.</p></div>
+    <div class="gallery"><div class="sample">Karya 01<br>Tambahkan gambar</div><div class="sample">Karya 02<br>Tambahkan gambar</div><div class="sample">Karya 03<br>Tambahkan gambar</div><div class="sample">Karya 04<br>Tambahkan gambar</div><div class="sample">Karya 05<br>Tambahkan gambar</div><div class="sample">Karya 06<br>Tambahkan gambar</div></div>
+  </div></section>
+  <section id="order" style="background:var(--paper)"><div class="wrap"><div class="section-head"><div class="eyebrow">How to order</div><h2>Cara memesan</h2><p>Alur pemesanan komisi di Moka'na.</p></div>
+    <div class="steps"><div class="step"><b>01</b><h3>Hubungi</h3><p>Kirim pesan dan pilih paket komisi.</p></div><div class="step"><b>02</b><h3>Brief</h3><p>Kirim deskripsi, pose, warna, dan referensi.</p></div><div class="step"><b>03</b><h3>Pengerjaan</h3><p>Konfirmasi sketsa dan revisi sesuai ketentuan.</p></div><div class="step"><b>04</b><h3>Selesai</h3><p>Lakukan pelunasan dan terima file final.</p></div></div>
+  </div></section>
+  <section id="terms"><div class="wrap"><div class="section-head"><div class="eyebrow">Please read</div><h2>Terms of service</h2></div>
+    <div class="terms"><ul><li>Pastikan brief dan referensi sudah jelas sebelum pesanan dimulai.</li><li>Revisi minor tersedia selama proses pengerjaan; perubahan besar dapat dikenakan biaya tambahan.</li><li>Waktu pengerjaan akan dikonfirmasi saat pemesanan.</li><li>Jangan mengaku karya komisi sebagai karya buatan sendiri.</li><li>Penggunaan komersial perlu dibicarakan dan disepakati terlebih dahulu.</li><li>Isi ketentuan ini dapat kamu ubah sesuai kebijakan komisi Moka'na.</li></ul></div>
+  </div></section>
+  <section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Let's create something</div><h2>Interested in a commission?</h2><p>Hubungi Moka'na untuk bertanya tentang slot, harga, dan detail pesanan.</p>
+    <a class="btn" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    <a class="btn light" href="https://x.com/" target="_blank" rel="noopener">X / Twitter</a>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Moka'na Art Commission. Made with care.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));</script>
+</body></html>
