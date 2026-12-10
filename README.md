@@ -1,2 +1,2 @@
-# mokafluf.github.io
+# mokaflufy.github.io
 Official Mokana Art Commission Website
